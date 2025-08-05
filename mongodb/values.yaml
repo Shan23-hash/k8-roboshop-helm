@@ -1,0 +1,3 @@
+statefulset:
+  imageURL: shan2324/mongodb
+  imageVersion: v1
